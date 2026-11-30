@@ -1,4 +1,4 @@
-# ROS 2 Autonomous Mobile Manipulator
+# ROS2 Autonomous Pickup and Exploration
 
 A simulated robot that explores an unfamiliar Gazebo world, builds a SLAM map, detects a small red cylinder with RGB-D vision, pauses Nav2, approaches and grasps the cylinder with inverse kinematics, then resumes exploration.
 
@@ -17,7 +17,7 @@ The owner supplied this screenshot and confirmed the cylinder was lifted and tha
 | `erc_ros2_simple_arm_py` | Arm IK and pickup trajectory. |
 | `erc_trajectory_server` | Path visualization. |
 
-The repository is a standalone ROS workspace. Packages shared with the separate navigation or arm repositories are copied here so this project can be cloned and built by itself. The cylinder position is not hardcoded; place `models/red_cylinder` manually at a reachable location in Gazebo.
+The repository is a standalone ROS workspace. Packages shared with [SLAM Frontier Exploration ROS2](https://github.com/bhavyapatel0711/slam-frontier-exploration-ROS2) and [Robotic Arm Inverse Kinematics ROS2](https://github.com/bhavyapatel0711/robotic-arm-inverse-kinematics-ROS2) are copied here so this project can be cloned and built by itself. The cylinder position is not hardcoded; place `models/red_cylinder` manually at a reachable location in Gazebo.
 
 ## Requirements and build
 
