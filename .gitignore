@@ -1,0 +1,16 @@
+build/
+install/
+log/
+.colcon/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.bag
+*.db3
+*.mcap
+*.log
+.DS_Store
+Thumbs.db
+
