@@ -4,7 +4,7 @@ A simulated robot that explores an unfamiliar Gazebo world, builds a SLAM map, d
 
 ![Gazebo arm at the red cylinder during the successful pickup run](docs/evidence/cylinder-pickup.png)
 
-The owner supplied this screenshot and confirmed the cylinder was lifted and that the robot covered the environment. A [recording of the Gazebo cylinder demonstration](docs/evidence/final-demo.mp4) is also included. The recording shows the cylinder being placed in Gazebo and the robot manipulating it; it is not a continuous record of the entire exploration path.
+The owner supplied this screenshot and confirmed the cylinder was lifted and that the robot covered the environment. Watch the [compact Gazebo demo](docs/evidence/final-demo-preview.mp4), or download the [original recording](docs/evidence/final-demo.mp4). The recording shows the cylinder being placed in Gazebo and the robot manipulating it; it is not a continuous record of the entire exploration path.
 
 ## What this repository contains
 
@@ -64,7 +64,7 @@ The three-panel OpenCV window shows the **raw** HSV mask even for red objects th
 ## Evidence and attribution
 
 - [Pickup screenshot](docs/evidence/cylinder-pickup.png).
-- [Gazebo demonstration video](docs/evidence/final-demo.mp4) (about 2 minutes 13 seconds, 35 MB).
+- [Compact Gazebo demo](docs/evidence/final-demo-preview.mp4) (about 2 minutes 13 seconds, 1.5 MB) and [original recording](docs/evidence/final-demo.mp4) (35 MB).
 - [Evidence notes](docs/evidence/README.md).
 - [Upstream credit and model note](docs/ATTRIBUTION.md).
 
