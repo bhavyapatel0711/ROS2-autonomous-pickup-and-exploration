@@ -2,6 +2,8 @@
 
 A simulated robot that explores an unfamiliar Gazebo world, builds a SLAM map, detects a small red cylinder with RGB-D vision, pauses Nav2, approaches and grasps the cylinder with inverse kinematics, then resumes exploration.
 
+Completed as part of [WinteROS 2025](https://gymkhana.iitb.ac.in/instiapp/event/winteros-bootcamp--electronics-and-robotics-club-c538d1c6), a ROS bootcamp conducted by the Electronics and Robotics Club (ERC), IIT Bombay. Package and model provenance is documented in [Attribution](docs/ATTRIBUTION.md).
+
 ![Gazebo arm at the red cylinder during the successful pickup run](docs/evidence/cylinder-pickup.png)
 
 The owner supplied this screenshot and confirmed the cylinder was lifted and that the robot covered the environment. Open the [compact Gazebo demo](docs/evidence/final-demo-preview.mp4) and select **View raw** to play or download it, or download the [original recording](docs/evidence/final-demo.mp4). The recording shows the cylinder being placed in Gazebo and the robot manipulating it; it is not a continuous record of the entire exploration path.
