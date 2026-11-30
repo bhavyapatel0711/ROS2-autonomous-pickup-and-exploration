@@ -4,7 +4,7 @@ A simulated robot that explores an unfamiliar Gazebo world, builds a SLAM map, d
 
 ![Gazebo arm at the red cylinder during the successful pickup run](docs/evidence/cylinder-pickup.png)
 
-The owner supplied this screenshot and confirmed the cylinder was lifted and that the robot covered the environment. Watch the [compact Gazebo demo](docs/evidence/final-demo-preview.mp4), or download the [original recording](docs/evidence/final-demo.mp4). The recording shows the cylinder being placed in Gazebo and the robot manipulating it; it is not a continuous record of the entire exploration path.
+The owner supplied this screenshot and confirmed the cylinder was lifted and that the robot covered the environment. Open the [compact Gazebo demo](docs/evidence/final-demo-preview.mp4) and select **View raw** to play or download it, or download the [original recording](docs/evidence/final-demo.mp4). The recording shows the cylinder being placed in Gazebo and the robot manipulating it; it is not a continuous record of the entire exploration path.
 
 ## What this repository contains
 
